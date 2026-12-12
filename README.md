@@ -31,7 +31,7 @@ Small, local-first tools for engineering offices - drawings never leave the offi
 |---|---|---|
 | **FP-CHECK** | Checks road alignments and vertical profiles against **DMRB CD 109**, reports findings and marks them in the drawing | Civil 3D plugin (C#), Python rules engine |
 | **FP-BATCHPLOT** | Plots every layout of every DWG in a folder to PDF, names them consistently, merges and reports | Python, AutoCAD Core Console |
-| **FP-METRAJ** | Quantity take-off per layer (length, area, block counts) from a folder of DWGs into one Excel report | Python, Excel |
+| **FP-QUANTITIES** | Quantity take-off per layer (length, area, block counts) from a folder of DWGs into one Excel report | Python, Excel |
 | **Site Diary** | Turns a construction-site WhatsApp export into daily reports, an approval screen and progress-payment evidence | Python |
 
 ### 🧰 Toolbox
