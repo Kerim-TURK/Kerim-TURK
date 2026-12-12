@@ -34,6 +34,13 @@ Small, local-first tools for engineering offices - drawings never leave the offi
 | **FP-QUANTITIES** | Quantity take-off per layer (length, area, block counts) from a folder of DWGs into one Excel report | Python, Excel |
 | **Site Diary** | Turns a construction-site WhatsApp export into daily reports, an approval screen and progress-payment evidence | Python |
 
+### 🎮 Side project: Tidehaven
+
+<a href="VIDEO_URL"><img src="media/tidehaven.jpg" alt="Tidehaven gameplay - click to play" width="720"/></a>
+
+*24 seconds of gameplay with the game's own sound - click to play.* An isometric settlement strategy game built in **Godot 4.5**:
+production chains, villagers who carry every log and stone, trade by ship, walls and defence. Over 260 automated checks keep it playable.
+
 ### 🧰 Toolbox
 `Civil 3D` · `AutoCAD` · `AutoLISP` · `C# / .NET` · `Python` · `NumPy` · `pytest` · `BIM (ISO 19650)` · `GIS / LiDAR` · `SQL`
 
