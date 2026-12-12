@@ -13,9 +13,9 @@
 
 ---
 
-### ⭐ Featured: [Channel Automation Pipeline](https://github.com/Kerim-TURK/channel-automation-pipeline)
+### ⭐ Featured: [YouTube Channel Automation Pipeline](https://github.com/Kerim-TURK/channel-automation-pipeline)
 
-<a href="https://github.com/Kerim-TURK/channel-automation-pipeline"><img src="https://raw.githubusercontent.com/Kerim-TURK/channel-automation-pipeline/main/docs/media/overview.jpg" alt="Channel Automation Pipeline overview" width="720"/></a>
+<a href="https://github.com/Kerim-TURK/channel-automation-pipeline"><img src="https://raw.githubusercontent.com/Kerim-TURK/channel-automation-pipeline/main/docs/media/overview.jpg" alt="YouTube Channel Automation Pipeline overview" width="720"/></a>
 
 One topic in, a finished YouTube video out: live web research with real sources, a narrated script with code-level checks,
 a rendered video (voice, stock footage or AI-generated images, music), a thumbnail and a scheduled upload.
