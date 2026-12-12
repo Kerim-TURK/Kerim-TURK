@@ -38,7 +38,7 @@ Small, local-first tools for engineering offices - drawings never leave the offi
 
 <a href="https://cdn.jsdelivr.net/gh/Kerim-TURK/Kerim-TURK@0427d176250404df32808d5039b25919d5f24bb1/media/tidehaven.mp4"><img src="media/tidehaven.jpg" alt="Tidehaven gameplay - click to play" width="720"/></a>
 
-*24 seconds of gameplay with the game's own sound - click to play.* An isometric settlement strategy game built in **Godot 4.5**:
+*60-second trailer with the game's own sound - click to play.* An isometric settlement strategy game built in **Godot 4.5**:
 production chains, villagers who carry every log and stone, trade by ship, walls and defence. Over 260 automated checks keep it playable.
 
 ### 🧰 Toolbox
