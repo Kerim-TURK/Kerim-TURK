@@ -1,10 +1,15 @@
 <h1 align="center">Hi, I'm Kerim 👷‍♂️💻</h1>
 <p align="center">
-  <b>Civil engineer (MSc) who automates the boring parts of road design and CAD.</b><br/>
-  Civil 3D &amp; BIM by day · Python and C# tools for engineering offices · AI video pipelines on the side.
+  <b>I help engineering teams spend less time on repetitive CAD work.</b><br/>
+  Civil engineer (MSc) working in road design, Civil 3D, and BIM. I build automation tools in Python and C# and work on AI video pipelines on the side.
+</p>
+<p align="center">
+  Tell me what’s eating up your time. I’ll take the time to see it through.<br/>
+  <b>Have a project in mind?</b> Let’s talk. My email is below.
 </p>
 
 <p align="center">
+  <a href="mailto:kerimturk@windowslive.com"><img src="https://img.shields.io/badge/kerimturk@windowslive.com-D14836?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email: kerimturk@windowslive.com"/></a>
   <a href="https://www.linkedin.com/in/kerimturk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Civil%203D-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" alt="Civil 3D"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
