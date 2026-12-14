@@ -1,11 +1,10 @@
 <h1 align="center">Hi, I'm Kerim 👷‍♂️💻</h1>
 <p align="center">
-  <b>I help engineering teams spend less time on repetitive CAD work.</b><br/>
+  <b>Exploring the limits of the latest AI models on real-world work.</b><br/>
   Civil engineer (MSc) working in road design, Civil 3D, and BIM. I build automation tools in Python and C# and work on AI video pipelines on the side.
 </p>
 <p align="center">
-  Tell me what’s eating up your time. I’ll take the time to see it through.<br/>
-  <b>Have a project in mind?</b> Let’s talk. My email is below.
+  Curious how AI fits into real engineering workflows? Let's talk.
 </p>
 
 <p align="center">
@@ -18,7 +17,16 @@
 
 ---
 
-### ⭐ Featured: [YouTube Channel Automation Pipeline](https://github.com/Kerim-TURK/channel-automation-pipeline)
+### ⭐ Featured: AI-assisted road design in Civil 3D
+
+<a href="https://github.com/Kerim-TURK/ai-road-design-demo"><img src="media/ai-road-design.gif" alt="AI-assisted road design in Civil 3D" width="720"/></a>
+
+A 2.2 km dual carriageway concept with 6 approval gates and **17 PASS / 0 FAIL** against DMRB CD 109.
+AI drafts. Engineers decide. Private prototype with code available on request.
+
+---
+
+### Also featured: [YouTube Channel Automation Pipeline](https://github.com/Kerim-TURK/channel-automation-pipeline)
 
 <a href="https://github.com/Kerim-TURK/channel-automation-pipeline"><img src="https://raw.githubusercontent.com/Kerim-TURK/channel-automation-pipeline/main/docs/media/overview.jpg" alt="YouTube Channel Automation Pipeline overview" width="720"/></a>
 
@@ -34,6 +42,7 @@ Small, local-first tools for engineering offices - drawings never leave the offi
 
 | Tool | What it does | Stack |
 |---|---|---|
+| **AI road design** | Corridor options, alignment, profile, corridor, sections and drawings in Civil 3D, driven by an AI assistant with engineer approval gates | Civil 3D .NET API, Claude, Python |
 | **FP-CHECK** | Checks road alignments and vertical profiles against **DMRB CD 109**, reports findings and marks them in the drawing | Civil 3D plugin (C#), Python rules engine |
 | **FP-BATCHPLOT** | Plots every layout of every DWG in a folder to PDF, names them consistently, merges and reports | Python, AutoCAD Core Console |
 | **FP-QUANTITIES** | Quantity take-off per layer (length, area, block counts) from a folder of DWGs into one Excel report | Python, Excel |
@@ -50,4 +59,4 @@ production chains, villagers who carry every log and stone, trade by ship, walls
 `Civil 3D` · `AutoCAD` · `AutoLISP` · `C# / .NET` · `Python` · `NumPy` · `pytest` · `BIM (ISO 19650)` · `GIS / LiDAR` · `SQL`
 
 ---
-<p align="center"><sub>Open to collaboration with engineering and design offices · <a href="https://www.linkedin.com/in/kerimturk/">LinkedIn</a></sub></p>
+<p align="center"><sub><a href="https://www.linkedin.com/in/kerimturk/">LinkedIn</a></sub></p>
