@@ -17,9 +17,9 @@
 
 ---
 
-### ⭐ Featured: [AI-assisted road design in Civil 3D](https://cdn.jsdelivr.net/gh/Kerim-TURK/Kerim-TURK@79236bfe4f2d34cb27c751174a8ade156d395a7f/media/ai-road-design.mp4)
+### ⭐ Featured: [AI-assisted road design in Civil 3D](https://cdn.jsdelivr.net/gh/Kerim-TURK/Kerim-TURK@6dd583c053e0a50ff464398dcc6833622b5aa48c/media/ai-road-design.mp4)
 
-<a href="https://cdn.jsdelivr.net/gh/Kerim-TURK/Kerim-TURK@79236bfe4f2d34cb27c751174a8ade156d395a7f/media/ai-road-design.mp4"><img src="media/ai-road-design.jpg" alt="AI-assisted road design in Civil 3D - click to play" width="720"/></a>
+<a href="https://cdn.jsdelivr.net/gh/Kerim-TURK/Kerim-TURK@6dd583c053e0a50ff464398dcc6833622b5aa48c/media/ai-road-design.mp4"><img src="media/ai-road-design.jpg" alt="AI-assisted road design in Civil 3D - click to play" width="720"/></a>
 
 *Two-minute walkthrough with narration - click to play.* Can AI design a road? I connected **Claude Opus 5.5** to **Civil 3D** and gave it
 a real site: LiDAR terrain, streams, woodland and buildings. It proposed and scored five corridors, set out the alignment and profile,
