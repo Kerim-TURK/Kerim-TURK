@@ -17,13 +17,14 @@
 
 ---
 
-### ⭐ Featured: AI-assisted road design in Civil 3D
+### ⭐ Featured: [AI-assisted road design in Civil 3D](https://cdn.jsdelivr.net/gh/Kerim-TURK/Kerim-TURK@79236bfe4f2d34cb27c751174a8ade156d395a7f/media/ai-road-design.mp4)
 
-<a href="https://github.com/Kerim-TURK/ai-road-design-demo"><img src="media/ai-road-design.jpg" alt="AI-assisted road design in Civil 3D overview" width="720"/></a>
+<a href="https://cdn.jsdelivr.net/gh/Kerim-TURK/Kerim-TURK@79236bfe4f2d34cb27c751174a8ade156d395a7f/media/ai-road-design.mp4"><img src="media/ai-road-design.jpg" alt="AI-assisted road design in Civil 3D - click to play" width="720"/></a>
 
-A 2.2 km dual carriageway concept with 6 approval gates and **17 PASS / 0 FAIL** against DMRB CD 109.
-AI drafts. Engineers decide. Private prototype with code available on request.
-
+*Two-minute walkthrough with narration - click to play.* Can AI design a road? I connected **Claude Opus 5.5** to **Civil 3D** and gave it
+a real site: LiDAR terrain, streams, woodland and buildings. It proposed and scored five corridors, set out the alignment and profile,
+checked them against the UK standard **DMRB CD 109** (**17 PASS / 0 FAIL**), cut 88 cross sections with earthworks and plotted six drawings.
+An engineer approved every one of the six steps. **AI drafts. Engineers decide.** Private prototype; happy to show a live demo.
 ---
 
 ### Also featured: [YouTube Channel Automation Pipeline](https://github.com/Kerim-TURK/channel-automation-pipeline)
