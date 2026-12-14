@@ -19,7 +19,7 @@
 
 ### ⭐ Featured: AI-assisted road design in Civil 3D
 
-<a href="https://github.com/Kerim-TURK/ai-road-design-demo"><img src="media/ai-road-design.gif" alt="AI-assisted road design in Civil 3D" width="720"/></a>
+<a href="https://github.com/Kerim-TURK/ai-road-design-demo"><img src="media/ai-road-design.jpg" alt="AI-assisted road design in Civil 3D overview" width="720"/></a>
 
 A 2.2 km dual carriageway concept with 6 approval gates and **17 PASS / 0 FAIL** against DMRB CD 109.
 AI drafts. Engineers decide. Private prototype with code available on request.
