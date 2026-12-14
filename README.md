@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kerim 👷‍♂️💻</h1>
+<h1 align="center">Hi, I'm Kerim. Testing what AI can really do.</h1>
 <p align="center">
   <b>Exploring the limits of the latest AI models on real-world work.</b><br/>
   Civil engineer (MSc) working in road design, Civil 3D, and BIM. I build automation tools in Python and C# and work on AI video pipelines on the side.
