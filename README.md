@@ -50,12 +50,12 @@ Small, local-first tools for engineering offices - drawings never leave the offi
 | **FP-QUANTITIES** | Quantity take-off per layer (length, area, block counts) from a folder of DWGs into one Excel report | Python, Excel |
 | **Site Diary** | Turns a construction-site WhatsApp export into daily reports, an approval screen and progress-payment evidence | Python |
 
-### 🎮 Side project: Tidehaven
+### 🎮 Side project: [Cliffmarch](https://github.com/Kerim-TURK/cliffmarch)
 
-<a href="https://cdn.jsdelivr.net/gh/Kerim-TURK/Kerim-TURK@22a7bee9f64ccb54f016d0e0fe7a21e0b1471e55/media/tidehaven.mp4"><img src="media/tidehaven.jpg" alt="Tidehaven gameplay - click to play" width="720"/></a>
+<a href="https://kerim-turk.github.io/cliffmarch/"><img src="media/cliffmarch.jpg" alt="Cliffmarch gameplay film - click to play" width="720"/></a>
 
-*60-second trailer with the game's own sound - click to play.* An isometric settlement strategy game built in **Godot 4.5**:
-production chains, villagers who carry every log and stone, trade by ship, walls and defence. Over 260 automated checks keep it playable.
+*Narrated gameplay film - click to play.* A settlement strategy game built in **Godot 4.5**, for everyone who misses the RTS games of the early 2000s:
+production chains, villagers who carry every log and stone, trade by ship, four ages that change how the town looks, armies with unit counters and rival lords. Over 260 automated checks keep it playable.
 
 ### 🧰 Toolbox
 `Civil 3D` · `AutoCAD` · `AutoLISP` · `C# / .NET` · `Python` · `NumPy` · `pytest` · `BIM (ISO 19650)` · `GIS / LiDAR` · `SQL`
